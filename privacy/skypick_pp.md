@@ -36,7 +36,7 @@ _Last updated: 26 August 2026_
 
 ## 문의 (Contact)
 
-- BrokenRadioLab · hcode1210@gmail.com
+- BrokenRadioLab · brokenradiolab@gmail.com
 
 ---
 
