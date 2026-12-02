@@ -45,7 +45,7 @@ The app does not request camera, location, contacts, microphone, or storage perm
 
 ## Children
 
-FlipPang is not directed to children under 13.
+FlipPang is a game anyone can enjoy, but it is not designed primarily for children under 13. The app collects no personal information from anyone, children included.
 
 ## Changes
 
@@ -104,7 +104,7 @@ _최종 수정: 2026년 12월 2일_
 
 ## 아동
 
-플립팡은 만 13세 미만 아동을 대상으로 하지 않습니다.
+플립팡은 전 연령이 즐길 수 있는 게임이지만, 만 13세 미만 아동을 주 대상으로 만들지는 않았습니다. 앱은 아동을 포함해 누구의 개인정보도 수집하지 않습니다.
 
 ## 변경
 
